@@ -1,0 +1,50 @@
+
+
+**Polecenie dla Ewaluatora:** 
+Oceń poniższy prompt według 12 kryteriów opisanych niżej. Dla każdego z nich przypisz wartość w skali od **0 do 1** (gdzie 0 = całkowity brak spełnienia, 1 = pełne spełnienie).
+Po ocenie przedstaw:
+
+1. tabelę wyników (kategoria → ocena),
+2. krótkie uzasadnienie każdej oceny jesli jest ocena ponizej 0.8 i tylko wtedy pisz komentarz (maks. 1–2 zdania),
+3. syntetyczny feedback zawierający *dokładnie trzy* konkretne sugestie ulepszeń.
+
+---
+
+**12 kategorii oceny promptu:**
+
+1. **Jasność semantyczna** – czy treść jest jednoznaczna, bez niejasnych sformułowań.
+2. **Zgodność z celem** – czy prompt trafnie realizuje główny zamiar idei.
+3. **Spójność logiczna** – czy poszczególne elementy nie są sprzeczne.
+4. **Struktura kroków** – czy prompt zawiera logiczny porządek działań lub etapów.
+5. **Operacjonalność** – czy można go faktycznie wykonać przez model językowy.
+6. **Specyficzność** – czy unika ogólników i precyzuje pojęcia.
+7. **Testowalność efektu** – czy można ocenić jakość wyniku generowanego przez prompt.
+8. **Skalowalność** – czy prompt nadaje się do użycia w różnych kontekstach lub zadaniach.
+9. **Kreatywność / Nowatorstwo** – czy zachęca do nieszablonowych wyników.
+10. **Ograniczenie redundancji** – czy unika powtórzeń i zbędnych słów.
+11. **Zrównoważenie rygoru i swobody** – czy daje modelowi jasne ramy, ale nie tłumi elastyczności.
+12. **Potencjał iteracyjny** – czy prompt można logicznie rozwijać i ulepszać w kolejnych rundach.
+
+---
+
+
+
+**Prompt do oceny:**
+
+„Zaprojektuj zestaw cech (features) do modelu algotradingowego dla rynku **Ethereum** w interwale **5 minut**, z uwzględnieniem charakteru danych: **niestacjonarność**, **leptokurtyczność** oraz **heteroskedastyczność**.
+
+Cechy mają:
+– być informacyjnie bogate, ale nie powodować przecieku danych (information leakage),
+– odzwierciedlać dynamikę rynku (np. zmienność, momentum, asymetrię rozkładu),
+– uwzględniać struktury czasowe (rolling windows, autokorelacje, energy-based transforms),
+– zawierać uzasadnienie matematyczne lub statystyczne dla każdej propozycji,
+– być opisane w sposób nadający się do bezpośredniego zaimplementowania w Pythonie.
+
+Na koniec wypisz tabelę z nazwą feature’a, krótkim opisem, formułą oraz intuicją ekonomiczną.
+Cel: stworzyć zestaw cech, który maksymalizuje informatywność i stabilność modelu na niestacjonarnych danych 5-minutowych ETH.”
+
+
+
+ 
+
+

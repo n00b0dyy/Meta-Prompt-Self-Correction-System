@@ -1,0 +1,16 @@
+**Polecenie początkowe dla Generatora (Model A):**
+
+„Na podstawie podanej idei wygeneruj wersję promptu.
+Prompt ma być kompletny, precyzyjny i możliwy do bezpośredniego użycia przez model językowy.
+Uwzględnij w nim:
+– jasne określenie celu,
+– strukturę kroków prowadzących do wykonania zadania,
+– minimalizację niejednoznaczności,
+– unikanie przecieku informacji (information leakage),
+– spójność logiczną i możliwość późniejszej iteracyjnej poprawy.
+
+Nie dodawaj komentarzy, wyjaśnień ani metaopisu.
+Wynik: wyłącznie czysty, krotki i zwiezly prompt gotowy do ewaluacji.”
+
+
+Idea:
